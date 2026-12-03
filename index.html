@@ -190,7 +190,7 @@ Notes:  Enter username should be handled in MMO backend for single sign-on
                                                                                 bubbles: true,
                                                                                 composed: true}));
                     let statusTextElement = document.getElementById("statustext");
-                    statusTextElement.textContent = "Request-> " + JSON.stringify(detail);
+                    statusTextElement.textContent = "Requested flow with -> " + JSON.stringify(detail);
                     statusTextElement.style.color = "green";                                                            
                     console.log("Dispatched loadflow event:", JSON.stringify(detail));
                 }
