@@ -180,7 +180,10 @@ Notes:  Enter username should be handled in MMO backend for single sign-on
             function sendCaseNumberAndFlowEvent(){
                 if(flowApiNameOut && caseNumberOut){
                     wrapperContainer.dispatchEvent(new CustomEvent("loadflow", {detail: {flowApiName: flowApiNameOut,
-                                                                                caseNumber: caseNumberOut
+                                                                                caseNumber: caseNumberOut,
+                                                                                vrn: 'JY27ABC',
+                                                                                obuSerial: 61122,
+                                                                                mmoJobNumber: "Job 1234"
                                                                                 },
                                                                                 bubbles: true,
                                                                                 composed: true}));
