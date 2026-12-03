@@ -184,10 +184,10 @@ Notes:  Enter username should be handled in MMO backend for single sign-on
                                 vrn: 'JY27ABC',
                                 obuSerial: 61122,
                                 mmoJobNumber: "Job 1234"
-                                },
-                                bubbles: true,
-                                composed: true};
-                    wrapperContainer.dispatchEvent(new CustomEvent("loadflow", {detail: detail ));
+                                };
+                    wrapperContainer.dispatchEvent(new CustomEvent("loadflow", {detail: detail,
+                                                                                bubbles: true,
+                                                                                composed: true}));
                     let statusTextElement = document.getElementById("statustext");
                     statusTextElement.textContent = "Requested flow: " + flowApiNameOut + " with Case Number: " + caseNumberOut;
                     statusTextElement.style.color = "green";                                                            
