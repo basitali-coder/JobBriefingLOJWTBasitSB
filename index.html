@@ -187,11 +187,11 @@ Notes:  Enter username should be handled in MMO backend for single sign-on
                                 },
                                 bubbles: true,
                                 composed: true};
-                    wrapperContainer.dispatchEvent(new CustomEvent("loadflow", {detail: ));
+                    wrapperContainer.dispatchEvent(new CustomEvent("loadflow", {detail: detail ));
                     let statusTextElement = document.getElementById("statustext");
                     statusTextElement.textContent = "Requested flow: " + flowApiNameOut + " with Case Number: " + caseNumberOut;
                     statusTextElement.style.color = "green";                                                            
-                    console.log("Dispatched loadflow event:", JSON.stringify({flowApiName: flowApiNameOut, caseNumber: caseNumberOut}));
+                    console.log("Dispatched loadflow event:", JSON.stringify(detail));
                 }
             }
 
