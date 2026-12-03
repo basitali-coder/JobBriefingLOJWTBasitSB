@@ -181,9 +181,10 @@ Notes:  Enter username should be handled in MMO backend for single sign-on
                 if(flowApiNameOut && caseNumberOut){
                     let detail = {flowApiName: flowApiNameOut,
                                 caseNumber: caseNumberOut,
-                                vrn: 'JY27ABC',
-                                obuSerial: 61122,
-                                mmoJobNumber: "Job 1234"
+                                flowInputVariables:{
+                                        vrn: 'JY27ABC',
+                                        obuSerial: 61122,
+                                        mmoJobNumber: "Job 1234"}
                                 };
                     wrapperContainer.dispatchEvent(new CustomEvent("loadflow", {detail: detail,
                                                                                 bubbles: true,
